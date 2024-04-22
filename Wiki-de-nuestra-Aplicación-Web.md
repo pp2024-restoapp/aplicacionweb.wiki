@@ -31,4 +31,6 @@ Reagrupamiento e inicio de actividades de relevamiento, documentación y plantea
 
 ![image](https://github.com/pp2024-restoapp/aplicacionweb/assets/107001574/8e952d08-bfa0-480e-8b5a-3562c2f8c5d1)
 
+19/04/2024
 
+Se discutieron algunas mejoras, historias de usuarios y divisón de tareas para ser asignadas en el kanban

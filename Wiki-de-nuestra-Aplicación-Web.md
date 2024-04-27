@@ -122,7 +122,7 @@ Resultados:
 
 Sprint 0
 
-1.- Se controlaron las actividades que se definieron y la participación de cada uno de los miembros del equipo para este Sprint 0 .
+1.- Se controlaron las actividades que se definieron y la participación de cada uno de los miembros del equipo para este Sprint0 
 
 2.- Se hizo un control de todas las “#US01 para el próximo Sprint 1 para tratar de ir definiendo la actividad a realizar cada participante del equipo.
 

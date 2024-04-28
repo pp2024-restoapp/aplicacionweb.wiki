@@ -130,3 +130,32 @@ Sprint 0
 
 4.-Se completa la información solicitada en el foro de practica profesionalizante entre todo el equipo.
 
+## 26/04/2024 - restrospective, cierre de sprint 0
+
+**participantes:**
+* Fernando Juárez
+* Ariel Peralta
+* Candela Iara Neil
+* Elias Giannantonio
+* Fernando Vidaurre
+* Juan Ignacio Naveda
+* Nicolas Lucero
+* Tomas Duro
+
+
+**duración:** 1 hora y media
+
+**Resultados:**
+
+. puesta en común de tareas trabajadas
+
+. cierre de TKs propuestas para el sprint
+
+. repaso de futuras tareas con respecto a sprint 1
+
+. Se evaluaron las tareas repartidas, 
+
+. el Scrum Master se aseguró de que las mismas estén completas para finalizar hoy mismo con el SPRINT 0.
+
+. Surgieron ideas varias sobre como trabajar a futuro con Github en el SPRINT 1 y sobre como se asignaran las mejoras para proyectarlas en la web de manera exitosa
+

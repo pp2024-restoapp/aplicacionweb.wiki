@@ -159,3 +159,32 @@ Sprint 0
 
 . Surgieron ideas varias sobre como trabajar a futuro con Github en el SPRINT 1 y sobre como se asignaran las mejoras para proyectarlas en la web de manera exitosa
 
+# SPRINT 1
+## 30/04/2024: Inicio del sprint 1
+
+
+****Participantes de la reunión****
+
+* nicolas lucero - scrum master
+
+ developers:
+
+* ariel peralta
+* juan ignacio naveda
+* elias giannantonio
+* candela neil
+* fernando juarez
+* fernando vidaurre
+* mauricio arce
+* trinidad benegas
+
+**Duración:** 1 hora Y 30 aprox
+
+**Resultados:**
+
+. comprobamos que todos los miembros del equipo pudieran correr el proyecto en Angular y Django
+
+. verificamos cuáles tareas de la rúbrica para sprint 1 ya estaban completas y cuáles necesitaban revisión
+
+. asignamos y dividimos tareas para el sprint 1
+

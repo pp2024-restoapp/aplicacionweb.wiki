@@ -188,3 +188,32 @@ Sprint 0
 
 . asignamos y dividimos tareas para el sprint 1
 
+## 07/05- Daily Meeting
+
+****Participantes de la reunión****
+
+mauri arce
+
+* nicolas lucero
+
+* julio Vidaurre
+
+* juan Ignacio aveda
+
+* Fernando juarez
+
+* candela Neil
+
+* Ariel peralta
+
+**Resultados:**
+
+. pruebas de registro de usuario
+
+. chequeos de backend
+
+. repaso de issues asignadas
+
+. corrección de errores mínimos de frontend
+
+. listado de detalles para mejoras y últimos retoques

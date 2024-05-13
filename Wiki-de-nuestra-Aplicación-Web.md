@@ -192,7 +192,7 @@ Sprint 0
 
 ****Participantes de la reunión****
 
-mauri arce
+* mauri arce
 
 * nicolas lucero
 
@@ -217,3 +217,21 @@ mauri arce
 . corrección de errores mínimos de frontend
 
 . listado de detalles para mejoras y últimos retoques
+
+## 10/04/2024 - Daily Meeting
+
+****Participantes de la reunión****
+
+* Fernando Juarez
+* Ariel Peralta
+* Fernando Vidaurre
+* Nicolás Lucero
+* Ignacio Naveda
+* Tomás Duro
+* Elías Giannantonio
+
+
+En la reunión se trató acerca de los detalles que le faltaba a la web, tanto visuales como de lógica. Se dividieron tareas entre algunos de los integrantes para resolver las mismas.
+Se comentó que el trabajo de emprendedurismo ya está hecho y queda por hacer el trabajo de Tecnología y Desarrollo, en el cuál también se dividieron las tareas.
+
+Por último se acordó una reunión para la próxima semana para realizar el restrospective.

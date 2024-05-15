@@ -235,3 +235,23 @@ En la reunión se trató acerca de los detalles que le faltaba a la web, tanto v
 Se comentó que el trabajo de emprendedurismo ya está hecho y queda por hacer el trabajo de Tecnología y Desarrollo, en el cuál también se dividieron las tareas.
 
 Por último se acordó una reunión para la próxima semana para realizar el restrospective.
+
+## 15/05- reunión retrospective cierre sprint 1
+****Participantes de la reunión****
+* Ariel peralta
+* julio Fernando Vidaurre
+* mauricio arce
+* Ignacio naveda
+* tomas duro
+* candela Neil
+* Fernando juarez
+
+duración 1 hora 
+
+* cierre de sprint
+* repaso de tareas asignadas
+* corrección de bugs
+* cierre de issues
+* retoques finales para presentación de web
+* chequeo de diagramas
+* arreglo de 'detalles' en cards de 'carta'

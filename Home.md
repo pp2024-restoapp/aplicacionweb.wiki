@@ -25,10 +25,10 @@ Automático: Configura la aplicación para que cambie automáticamente según la
 Puedes reservar mesas de forma rápida y sencilla a través de nuestro calendario interactivo.
 
 ## Proceso de Reserva:
-### Selecciona Fecha y Hora: Escoge la fecha y la hora para tu reserva en el calendario.
-### Indica Cantidad de Personas: Especifica el número de personas que asistirán.
-### Confirma la Reserva: Revisa los detalles y confirma tu reserva.
-### Cantidad de Personas
+_Selecciona Fecha y Hora_: Escoge la fecha y la hora para tu reserva en el calendario.
+_Indica Cantidad de Personas_: Especifica el número de personas que asistirán.
+_Confirma la Reserva_: Revisa los detalles y confirma tu reserva.
+_Cantidad de Personas_:
 Durante el proceso de reserva, es importante que indiques la cantidad de personas para garantizar que haya suficiente espacio y comodidad para todos.
 
 ## Acceso por Código QR

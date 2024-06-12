@@ -1,4 +1,8 @@
 # BIENVENIDO A RESTOAPP
+<p align="center">
+  <img src="https://github.com/pp2024-restoapp/aplicacionmovil/blob/main/app/src/main/res/drawable/logo.png" alt="Logo de restoApp" width="200">
+</p>
+
 La aplicación **web restoApp** está diseñada para facilitar la experiencia de nuestros clientes, permitiéndoles _explorar nuestro menú, hacer pedidos y reservar mesas de manera rápida y sencilla._
 
 ## Catálogo de Comidas
